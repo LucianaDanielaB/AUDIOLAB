@@ -1,16 +1,25 @@
-# React + Vite
+# Audiolab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-commerce de equipamiento de audio desarrollado con **React**, **Vite** y **Firebase** (Firestore y Authentication).
 
-Currently, two official plugins are available:
+## Funcionalidades principales
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Catálogo de productos:** listado conectado a Firebase Firestore con búsqueda, filtrado por categoría y paginación.
+- **Carrito de compras:** gestión con Context API (agregar, sumar/restar cantidades, eliminar productos, vaciar carrito y cálculo de subtotal/total).
+- **Autenticación y roles:** inicio de sesión y registro con Firebase Authentication, rutas protegidas y panel de administración (`/gestion`) restringido al usuario administrador.
+- **CRUD de productos:** alta, edición y eliminación de productos en Firestore con validaciones, estados de carga/error y normalización de imágenes locales (`.webp`) en `public/images/`.
+- **Diseño responsivo:** adaptación a distintas resoluciones de pantalla.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React + Vite
+- React Router
+- Context API
+- Firebase (Firestore y Authentication)
+- CSS
 
-## Expanding the ESLint configuration
+## Instalación y ejecución en local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+pnpm install
+pnpm run dev
